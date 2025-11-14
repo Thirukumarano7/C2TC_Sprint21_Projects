@@ -1,0 +1,70 @@
+/* =========================
+🌈 GLOBAL STYLES
+========================= */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  min-height: 100vh;
+  color: #222;
+  background: radial-gradient(circle at top left, #66a3ff, #ffb3c6);
+  background-attachment: fixed;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  top: -100px;
+  left: -100px;
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, #003fa6, transparent 70%);
+  border-radius: 50%;
+  animation: floatLight 8s ease-in-out infinite alternate;
+  opacity: 0.5;
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  bottom: -120px;
+  right: -100px;
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, #ff0033, transparent 70%);
+  border-radius: 50%;
+  animation: floatLight2 10s ease-in-out infinite alternate;
+  opacity: 0.5;
+}
+
+
+/* HEADER */
+.app-header {
+  background: linear-gradient(135deg, #002b7f, #ff0033, #002b7f);
+  background-size: 200% 200%;
+  animation: gradientShift 6s ease infinite;
+  color: white;
+  padding: 25px 0;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+
+.app-header h1 {
+  font-size: 2rem;
+  letter-spacing: 1px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+
+/* FOOTER */
+.app-footer {
+  margin-top: 60px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #444;
+  background: rgba(255, 255, 255, 0.5);
+}

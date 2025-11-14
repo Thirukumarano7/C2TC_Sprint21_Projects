@@ -1,0 +1,81 @@
+/* =========================
+💼 CUSTOMER LIST STYLING
+========================= */
+.customer-list-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  background: rgba(255, 255, 255, 0.65);
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.customer-list-container h2 {
+  font-size: 2rem;
+  color: #002b7f;
+  margin-bottom: 30px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.customer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 25px;
+  justify-items: center;
+}
+
+/* ⭐ FIXED CUSTOMER CARD WIDTH — STRUCTURE UNCHANGED */
+.customer-card {
+  background: rgba(255, 255, 255, 0.612);
+  backdrop-filter: blur(8px);
+  border-radius: 18px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  text-align: left;
+
+  /* 👇 Only fix added — does NOT affect structure */
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.customer-card button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-right: 10px;
+  transition: all 0.3s ease;
+}
+
+/* EDIT BUTTON – Blue Gradient */
+.customer-card .edit-btn {
+  background: linear-gradient(135deg, #002b7f, #0059ff);
+  color: white;
+  box-shadow: 0 4px 10px rgba(0, 43, 127, 0.3);
+}
+
+.customer-card .edit-btn:hover {
+  background: linear-gradient(135deg, #003fa6, #1a6bff);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 43, 127, 0.35);
+}
+
+/* DELETE BUTTON – Red Gradient */
+.customer-card .delete-btn {
+  background: linear-gradient(135deg, #ff0033, #cc002a);
+  color: white;
+  box-shadow: 0 4px 10px rgba(255, 0, 51, 0.3);
+}
+
+.customer-card .delete-btn:hover {
+  background: linear-gradient(135deg, #cc002a, #99001f);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(255, 0, 51, 0.35);
+}
